@@ -1,3 +1,8 @@
+// Based on a tutorial by Bro Code
+// Original video: https://youtu.be/rA7tfvpkw0I
+// I do not claim ownership of the original code.
+// You may notice some slight modifications, but the core logic remains largely the same as in the original tutorial.
+
 import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Font;
@@ -9,10 +14,6 @@ import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
-
-// Based on a tutorial by Bro Code
-// Original video: https://youtu.be/rA7tfvpkw0I
-// You may notice some slight modifications, but the core logic remains largely the same as in the original tutorial.
 
 // GameFrame handles the GUI and the core game logic for Tic-Tac-Toe.
 // Implements ActionListener to detect when the grid buttons are clicked.
